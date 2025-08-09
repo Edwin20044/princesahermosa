@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>💖 Nuestro Amor 💖</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ffe6f0, #ffe0f7);
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      color: #ff4d88;
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .button-container {
+      margin-top: 30px;
+    }
+
+    .btn {
+      background-color: #ff66a3;
+      color: white;
+      padding: 15px 25px;
+      margin: 10px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ff3385;
+      transform: scale(1.1);
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      padding: 20px;
+      max-width: 400px;
+      margin: 20px auto;
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .final-container {
+      margin-top: 50px;
+      display: none;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .link-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 20px;
+      background-color: #ff3399;
+      color: white;
+      font-size: 16px;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: background-color 0.3s;
+    }
+
+    .link-button:hover {
+      background-color: #e60073;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💝 Para la niña más hermosa de este mundo,
+    Feliz 2 años y 4 meses, mi amor💝</h1>
+  <p>Haz clic en los botones para ver cada tarjetita con amor de tu niño... la ultima es algo especial para ti✨</p>
+
+  <div class="button-container">
+    <button class="btn" onclick="mostrarTarjeta(1)">Botón 1</button>
+    <button class="btn" onclick="mostrarTarjeta(2)">Botón 2</button>
+    <button class="btn" onclick="mostrarTarjeta(3)">Botón 3</button>
+    <button class="btn" onclick="mostrarTarjeta(4)">Botón 4</button>
+    <button class="btn" onclick="mostrarTarjeta(5)">Botón 5</button>
+  </div>
+
+  <div id="tarjetaContainer"></div>
+
+  <div class="final-container" id="finalContainer">
+    <div class="card">
+      <h2>🎉 ¡Feliz 2 años y 4 meses, mi amor! 🎉</h2>
+      <p>Gracias por estar a mi lado, por tu dulzura, tu paciencia y por todos los momentos hermosos que compartimos.</p>
+      <p>Eres y siempre serás la mujer, niña, esposa, princesa hermosa de mis ojos, a la quien ire a ver por el resto de mi vida, casarnos, vivir juntos, hacer muchas cosas de novios, esposos, pareja como le entienda usted mejor,A tu lado he aprendido que el amor no se dice, se demuestra... y cada día contigo es prueba de que lo nuestro es real, es fuerte, es eterno.
+
+    Eres mi mejor historia, mi lugar favorito, mi persona, el AMOR DE MI VIDAAAAA, te amo profundamente como no tienes idea, Porque contigo, el tiempo no solo pasa, se vive.
+Porque tus abrazos no solo abrigan, sanan. Porque tu risa no solo alegra, me completa, Hemos reído, llorado, soñado, crecido y sobre todo, amado con el alma(yo si te amo con toda mi alma).
+
+Cada día contigo es una nueva oportunidad para enamorarme de ti otra vez.
+Me haces sentir querido, valorado, acompañado y feliz, cada vez que te tengo conmigo me haces el niño mas feliz, nunca quiero perderte, eres y siempre seras el amor de mi vida, la mujer que siempre soñé, la niña que siempre quise tener a mi lado, la esposa que siempre quise tener, la mujer con quien quiero pasar el resto de mi vida, contigo quiero vivir, reir, llorar, soñar y sobre todo, amarte por siempre y para siempre, espero y me puedas dar la oportunidad de seguir siendo tu noviecito, nunca te he dejado de amar, Feliz 2 años y 4 meses preciosaaaaaaaa.
+
+Gracias por ser tan tú..... 💘 <strong>Te amo mucho MAYRA!!!</strong> 💘</p>
+
+      <!-- Botón que lleva al video en YouTube -->
+      <a class="link-button" href="https://www.youtube.com/watch?v=Xiqt13eW9cw" target="_blank">
+        🎶 Una cancion para ti
+      </a>
+    </div>
+  </div>
+
+  <script>
+    let desbloqueado = false;
+
+    const mensajes = {
+      1: "💌 Tu sonrisa ilumina mi día más que el sol ☀️",
+      2: "🌹 Cada momento contigo es un tesoro que guardo en el corazón",
+      3: "🥰 Me haces feliz con solo existir, eres la mujer de mis sueños",
+      4: "🌈 Eres mi lugar favorito,mi lugar seguro, mi hogar en este mundo",
+      5: "🎁 es para ti preciosa"
+    };
+
+    function mostrarTarjeta(num) {
+      const contenedor = document.getElementById("tarjetaContainer");
+      const tarjeta = document.createElement("div");
+      tarjeta.className = "card";
+      tarjeta.innerText = mensajes[num];
+      contenedor.appendChild(tarjeta);
+
+      if (num === 5 && !desbloqueado) {
+        desbloqueado = true;
+        setTimeout(() => {
+          document.getElementById("finalContainer").style.display = "block";
+        }, 1000);
+      }
+    }
+  </script>
+
+</body>
+</html>
